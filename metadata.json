@@ -1,0 +1,6 @@
+{
+  "name": "Fashion and Fashion",
+  "description": "Contemporary Pakistani women's clothing brand offering luxury pret, festive formals, and heritage couture since 2016. Headquartered in Malir, Karachi with stores across Pakistan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
